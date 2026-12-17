@@ -6,7 +6,7 @@
 
 [**Download the Windows 64-bit installer — FPARL 0.1.2 candidate**](https://github.com/441loehex/FPARL/releases/download/v0.1.2-candidate/FPARL-Setup.exe) · [Browse releases and checksums](https://github.com/441loehex/FPARL/releases)
 
-The installer uses the same Windows application ID and install folder as 0.1.1, so running 0.1.2 over the existing install updates it in place. To remove it cleanly, close the game, open **Windows Settings → Apps → Installed apps → FPARL → Uninstall** (or run **Uninstall FPARL** from the Start Menu), and choose **No** when asked about saved runs to keep them. Choose **Yes** to remove the local save data too. The new candidate is built and its install, launch, and uninstall checks run by GitHub Actions.
+The installer uses the same Windows application ID and install folder as 0.1.1, so running 0.1.2 over the existing install updates it in place. To remove it cleanly, close the game, open **Windows Settings → Apps → Installed apps → FPARL → Uninstall** (or run **Uninstall FPARL** from the Start Menu), and choose **No** when asked about saved runs to keep them. Choose **Yes** to remove the local save data too. Candidate 0.1.2 passed GitHub Actions install, file-version, headless launch, and uninstall checks. Installer SHA256: `bf5e3f65cd2f993732701af1d29ed90b5aaf72f0eea7bc73089713c7abe16da3`.
 
 ## In-game screenshots
 

@@ -1,0 +1,307 @@
+{
+  "font_file": "assets/fonts/DejaVuSansMono.ttf",
+  "font_sha256": "54bf827eb99404e8f430c330ad30f063334f637eba0109b6a18d4f566a8e9dd8",
+  "font_size_px_for_mask_probe": 16,
+  "mask_probe_px": [
+    14,
+    20
+  ],
+  "nominal_advance_units": 1233,
+  "discovered_cmap_codepoints": 3322,
+  "accepted_codepoints_after_filters": 3178,
+  "unique_raster_masks_at_probe_size": 2802,
+  "unique_non_braille_masks": 2802,
+  "unique_braille_masks": 0,
+  "glyph_families_from_raster_features": {
+    "blank": 1,
+    "contoured": 1528,
+    "linear": 3,
+    "sparse": 1270
+  },
+  "rejected_codepoints_by_reason": {
+    "blank_nonspace_mask": 10,
+    "control_private_unassigned_mark_or_separator": 115,
+    "full_or_wide_east_asian": 19
+  },
+  "rendered_engine_glyphs": [
+    "·",
+    "ˈ",
+    "˙",
+    "†",
+    "′",
+    "∙",
+    "≡",
+    "─",
+    "━",
+    "│",
+    "┃",
+    "┄",
+    "┌",
+    "┐",
+    "└",
+    "┘",
+    "┤",
+    "┴",
+    "┼",
+    "═",
+    "║",
+    "╔",
+    "╗",
+    "╚",
+    "╝",
+    "╬",
+    "╱",
+    "╲",
+    "╳",
+    "▒",
+    "▓",
+    "▣",
+    "▫",
+    "▲",
+    "△",
+    "◉",
+    "♠",
+    "♣",
+    "♧"
+  ],
+  "missing_in_game_glyphs": [],
+  "contact_sheet": "docs/assets/glyph-contact-sheet.png",
+  "contact_sheet_samples": 176,
+  "notes": "Mask counts are a font and raster-size inventory, not gameplay usage. Generic Unicode properties are filters, not proof of semantic suitability. Runtime, non-fallback rendering, kerning and visible-use coverage remain separate checks.",
+  "runtime_glyph_coverage": {
+    "U+00B7": {
+      "present": true,
+      "glyph_index_name": "periodcentered",
+      "category": "Po",
+      "raster_family": "sparse"
+    },
+    "U+02C8": {
+      "present": true,
+      "glyph_index_name": "uni02C8",
+      "category": "Lm",
+      "raster_family": "sparse"
+    },
+    "U+02D9": {
+      "present": true,
+      "glyph_index_name": "dotaccent",
+      "category": "Sk",
+      "raster_family": "sparse"
+    },
+    "U+2020": {
+      "present": true,
+      "glyph_index_name": "dagger",
+      "category": "Po",
+      "raster_family": "contoured"
+    },
+    "U+2032": {
+      "present": true,
+      "glyph_index_name": "minute",
+      "category": "Po",
+      "raster_family": "sparse"
+    },
+    "U+2219": {
+      "present": true,
+      "glyph_index_name": "uni2219",
+      "category": "Sm",
+      "raster_family": "sparse"
+    },
+    "U+2261": {
+      "present": true,
+      "glyph_index_name": "equivalence",
+      "category": "Sm",
+      "raster_family": "contoured"
+    },
+    "U+2500": {
+      "present": true,
+      "glyph_index_name": "SF100000",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+2501": {
+      "present": true,
+      "glyph_index_name": "uni2501",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+2502": {
+      "present": true,
+      "glyph_index_name": "SF110000",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+2503": {
+      "present": true,
+      "glyph_index_name": "uni2503",
+      "category": "So",
+      "raster_family": "linear"
+    },
+    "U+2504": {
+      "present": true,
+      "glyph_index_name": "uni2504",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+250C": {
+      "present": true,
+      "glyph_index_name": "SF010000",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+2510": {
+      "present": true,
+      "glyph_index_name": "SF030000",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+2514": {
+      "present": true,
+      "glyph_index_name": "SF020000",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+2518": {
+      "present": true,
+      "glyph_index_name": "SF040000",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+2524": {
+      "present": true,
+      "glyph_index_name": "SF090000",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+2534": {
+      "present": true,
+      "glyph_index_name": "SF070000",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+253C": {
+      "present": true,
+      "glyph_index_name": "SF050000",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+2550": {
+      "present": true,
+      "glyph_index_name": "SF430000",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+2551": {
+      "present": true,
+      "glyph_index_name": "SF240000",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+2554": {
+      "present": true,
+      "glyph_index_name": "SF390000",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+2557": {
+      "present": true,
+      "glyph_index_name": "SF250000",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+255A": {
+      "present": true,
+      "glyph_index_name": "SF380000",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+255D": {
+      "present": true,
+      "glyph_index_name": "SF260000",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+256C": {
+      "present": true,
+      "glyph_index_name": "SF440000",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+2571": {
+      "present": true,
+      "glyph_index_name": "uni2571",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+2572": {
+      "present": true,
+      "glyph_index_name": "uni2572",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+2573": {
+      "present": true,
+      "glyph_index_name": "uni2573",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+2592": {
+      "present": true,
+      "glyph_index_name": "shade",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+2593": {
+      "present": true,
+      "glyph_index_name": "dkshade",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+25A3": {
+      "present": true,
+      "glyph_index_name": "uni25A3",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+25AB": {
+      "present": true,
+      "glyph_index_name": "H18551",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+25B2": {
+      "present": true,
+      "glyph_index_name": "triagup",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+25B3": {
+      "present": true,
+      "glyph_index_name": "uni25B3",
+      "category": "So",
+      "raster_family": "sparse"
+    },
+    "U+25C9": {
+      "present": true,
+      "glyph_index_name": "uni25C9",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+2660": {
+      "present": true,
+      "glyph_index_name": "spade",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+2663": {
+      "present": true,
+      "glyph_index_name": "club",
+      "category": "So",
+      "raster_family": "contoured"
+    },
+    "U+2667": {
+      "present": true,
+      "glyph_index_name": "uni2667",
+      "category": "So",
+      "raster_family": "sparse"
+    }
+  }
+}

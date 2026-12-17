@@ -23,7 +23,7 @@
 - GitHub Actions run `50174484657` exported the Windows x64 game, built the Inno Setup installer, installed it, launched it headlessly, uninstalled it, verified the install directory disappeared, and uploaded the installer and SHA256 file. This run's separate Pages job failed during first-time site creation.
 - Candidate run `50175685248` passed all Windows steps and published `v0.1.1-candidate`; the release includes `FPARL-Setup.exe` and `SHA256SUMS.txt`. Downloaded the release asset and verified its SHA256 against the published checksum: `6f03dc39f70879b13ff30f7f109247e2bef583e151c044a1bcc5028f26be61c6`.
 - `godot --headless --path . --export-release 'Windows Desktop' ...` recognized the preset but could not export because no Windows export templates are installed in this Linux workspace. The workflow downloads them on a Windows runner.
-- `git diff --check` — see final review below.
+- `git diff --check` — passed for the published code and documentation changes.
 
 ## Not verified / not complete
 

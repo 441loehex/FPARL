@@ -1,7 +1,7 @@
 extends Node2D
 
 const SAVE_PATH := "user://run.json"
-const FONT: Font = preload("res://assets/fonts/DejaVuSansMono.ttf")
+const FONT_SOURCE: FontFile = preload("res://assets/fonts/DejaVuSansMono.ttf")
 const FONT_SIZE := 16
 const CELL_W := 10.0
 const CELL_H := 18.0
@@ -24,8 +24,11 @@ var turns := 0
 var enemy := Vector2i(12, 12)
 var facing := Vector2i(1, 0)
 var last_damage_turn := -100
+var render_font: FontFile
 
 func _ready() -> void:
+	render_font = FONT_SOURCE.duplicate()
+	render_font.antialiasing = TextServer.FONT_ANTIALIASING_NONE
 	seed_value = int(Time.get_unix_time_from_system())
 	if FileAccess.file_exists(SAVE_PATH):
 		_load_run()
@@ -291,7 +294,7 @@ func _draw_pause() -> void:
 	_draw_line("╚════════════════════╝", 500, 378)
 
 func _draw_line(text: String, x: float, y: float) -> void:
-	draw_string(FONT, Vector2(x, y), text, HORIZONTAL_ALIGNMENT_LEFT, -1, FONT_SIZE, Color.WHITE)
+	draw_string(render_font, Vector2(x, y), text, HORIZONTAL_ALIGNMENT_LEFT, -1, FONT_SIZE, Color.WHITE)
 
 func _save_run() -> void:
 	var f := FileAccess.open(SAVE_PATH, FileAccess.WRITE)

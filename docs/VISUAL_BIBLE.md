@@ -6,7 +6,7 @@ The working checkout is an early 2D character-map game. This pass gives that exi
 
 ## Rendering rules in this build
 
-- One bundled DejaVu Sans Mono font (`assets/fonts/DejaVuSansMono.ttf`), one fixed 16 px size, one 1280 × 720 viewport, white foreground, black clear color.
+- One bundled DejaVu Sans Mono font (`assets/fonts/DejaVuSansMono.ttf`), one fixed 16 px size, one 1280 × 720 viewport, white foreground, black clear color, and font antialiasing disabled.
 - Title, heath, cave, map, pause, and run-ended screens are drawn as text and actual font glyphs on the same mono baseline. There are no colored sprites, sound, font fallback requests, or per-object font sizes.
 - Terrain motifs encode material and purpose: heath uses sparse dots and strokes; the road uses continuous horizontal rules; pine crowns use branching silhouettes; the ruin uses broken masonry; ridge cells use angular peaks; the stair uses a distinct square mark. Seed and world coordinates anchor the small variations.
 - The title uses a spare ruin-and-ridge vignette, generous black space, and field-note headings. The map uses a symbol key. The cave uses denser fractured stone edges, roof strata, columns, and separated crawler/stair glyphs.

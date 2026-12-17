@@ -10,7 +10,7 @@
 
 - Replaced fallback font drawing with a bundled DejaVu Sans Mono font at one 16 px size; included the license.
 - Redesigned the title, field header, heath map, survey key, underground passage, pause overlay, and run-ended screen using a fixed white-on-black character grid.
-- Added distinct deterministic glyph families for road, pine, masonry, ridge, stair, open heath, and cave structure. Retained existing input/gameplay routes.
+- Added distinct deterministic glyph families for road, pine, masonry, ridge, stair, open heath, and cave structure. Retained existing input/gameplay routes. Font antialiasing is disabled for crisp monochrome raster output.
 - Added a font cmap/advance/raster-mask census and a contact sheet. See `assets/glyph-coverage.json` and `assets/glyph-contact-sheet.png`.
 - Added a 64-bit Windows export preset, Inno Setup install/uninstall script, direct installer download CTA in README and the Pages source, and GitHub Actions for Windows export, setup executable, SHA256, tagged release assets, and Pages deployment from `main`.
 
@@ -21,6 +21,7 @@
 - Gameplay smoke harness — new run and movement, enter the underwatch, strike the crawler, return to the heath, take the fatal hit, and replay after death all passed.
 - `python3 tools/glyph_audit.py` — exited 0; 3,322 cmap entries, 3,178 filtered codepoints, 2,802 distinct 16 px probe masks, no missing game glyph literals in the bundled font.
 - GitHub Actions run `50174484657` exported the Windows x64 game, built the Inno Setup installer, installed it, launched it headlessly, uninstalled it, verified the install directory disappeared, and uploaded the installer and SHA256 file. This run's separate Pages job failed during first-time site creation.
+- Candidate run `50175029077` passed all Windows steps and published `v0.1.0-candidate`; the release includes `FPARL-Setup.exe` and `SHA256SUMS.txt`. Candidate 0.1.1 adds disabled font antialiasing and is in progress.
 - `godot --headless --path . --export-release 'Windows Desktop' ...` recognized the preset but could not export because no Windows export templates are installed in this Linux workspace. The workflow downloads them on a Windows runner.
 - `git diff --check` — see final review below.
 

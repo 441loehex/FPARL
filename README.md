@@ -21,4 +21,4 @@ Install Godot 4.7.2 and open this folder, or run `godot --path .`. Press **N** t
 
 ## Current scope
 
-This remains a small 2D character-map prototype. It is not a first-person 3D RPG and does not yet include a free-look camera, broad biomes or settlements, a complete Unicode atlas pipeline, material matching renderer, Windows-tested export, or published release. The visual pass improves the current game without presenting those missing systems as complete. See [the visual notes](docs/VISUAL_BIBLE.md) and [verified status](docs/STATUS.md).
+This remains a small 2D character-map prototype. It is not a first-person 3D RPG and does not yet include a free-look camera, broad biomes or settlements, a complete Unicode atlas pipeline, material matching renderer, or interactive Windows visual review. The visual pass improves the current game without presenting those missing systems as complete. See [the visual notes](docs/VISUAL_BIBLE.md) and [verified status](docs/STATUS.md).

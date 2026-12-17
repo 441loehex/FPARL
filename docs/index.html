@@ -17,6 +17,10 @@
     .download { display: inline-block; margin: 1rem 0; padding: 1rem 1.2rem; border: 2px solid #f3f0e7; color: #050505; background: #f3f0e7; font-weight: 700; text-decoration: none; }
     .download:hover, .download:focus-visible { color: #fff; background: #050505; outline: 2px solid #fff; outline-offset: 3px; }
     .links { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 1.5rem; }
+    .screenshots { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; margin: 2rem 0; }
+    figure { margin: 0; }
+    figure img { display: block; width: 100%; height: auto; border: 1px solid #777; }
+    figcaption { color: #aaa79e; font-size: .75rem; line-height: 1.5; margin-top: .55rem; }
     a { color: inherit; }
     .note { color: #aaa79e; font-size: .82rem; }
     footer { border-top: 1px solid #555; margin-top: 3rem; padding-top: 1rem; color: #aaa79e; font-size: .8rem; }
@@ -26,19 +30,18 @@
   <main>
     <div class="mast">FIELD NOTES / A SILENT EXPLORATION</div>
     <h1>FPARL</h1>
-    <p>A quiet frontier of roads, ruins, and buried histories. Follow the heath road east. Descend beneath the watch. Return if you can.</p>
-    <pre class="art" aria-label="A small monochrome character landscape">        ♠            ┌──────┐             ▲
-       /|\           │  ▫   │            /#\
-      / | \          │      │           /###\
-  ·  /  |  \  ·  ━━━┴──────┴━━━━━━━━━━/#####\  ·
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</pre>
-    <a class="download" href="https://github.com/441loehex/FPARL/releases/download/v0.1.1-candidate/FPARL-Setup.exe">↓ &nbsp; DOWNLOAD WINDOWS CANDIDATE</a>
-    <p class="note">Windows 10/11 · 64-bit · Free · Silent. Candidate 0.1.1 passed the automated install, launch, and uninstall smoke checks. Early 2D prototype; full visual acceptance is pending.</p>
+    <p>A quiet frontier of roads, ruins, and buried histories. Look around the heath, follow the road, and descend beneath the old watch.</p>
+    <a class="download" href="https://github.com/441loehex/FPARL/releases/download/v0.1.2-candidate/FPARL-Setup.exe">↓ &nbsp; DOWNLOAD FPARL 0.1.2 FOR WINDOWS</a>
+    <p class="note">Windows 10/11 · 64-bit · Free · Silent. Close the game and run the installer over 0.1.1 to update in place. To uninstall, use Windows Settings → Apps → Installed apps → FPARL; choose whether to keep saved runs when prompted.</p>
+    <section class="screenshots" aria-label="Screenshots from the running game">
+      <figure><img src="screenshots/heath.png" alt="First-person Unicode view across the heath, with a road and pine line"><figcaption>First-person heath view · eastward along the road · seed 3805201158.</figcaption></figure>
+      <figure><img src="screenshots/FPARL-3805201158-survey.png" alt="Survey map of the same generated heath and its ruins"><figcaption>The in-game survey map for the same run.</figcaption></figure>
+    </section>
     <div class="links">
-      <a href="https://github.com/441loehex/FPARL/releases">All releases and SHA256</a>
+      <a href="https://github.com/441loehex/FPARL/releases/tag/v0.1.2-candidate">Candidate release and SHA256</a>
       <a href="https://github.com/441loehex/FPARL">Source and play instructions</a>
     </div>
-    <footer>FPARL is an early 2D prototype. The world, interface, and illustrations are monochrome Unicode characters. No sound.</footer>
+    <footer>FPARL is an early first-person exploration prototype. Its world and interface use monochrome Unicode characters. Mouse look is enabled; no sound.</footer>
   </main>
 </body>
 </html>

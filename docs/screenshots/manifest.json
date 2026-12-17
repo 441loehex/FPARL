@@ -1,0 +1,21 @@
+{
+  "engine": "Godot 4.7.2.stable",
+  "renderer": "Compatibility",
+  "resolution": "1280x720",
+  "seed": 3805201158,
+  "capture_source": "Running game window, saved with the in-game F12 capture key",
+  "captures": [
+    {
+      "file": "heath.png",
+      "scene": "The Heath of Vey",
+      "state": "playing",
+      "heading_degrees": 0,
+      "health": "5/5"
+    },
+    {
+      "file": "FPARL-3805201158-survey.png",
+      "scene": "The Heath of Vey",
+      "state": "survey map"
+    }
+  ]
+}

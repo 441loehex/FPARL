@@ -1,5 +1,5 @@
 #define AppName "FPARL"
-#define AppVersion "0.1.1"
+#define AppVersion "0.1.2"
 #define AppPublisher "FPARL"
 #define AppExeName "FPARL.exe"
 

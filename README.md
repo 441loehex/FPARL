@@ -1,16 +1,28 @@
 # FPARL
 
-**FPARL** (First-Person ASCII Roguelike) is a silent, seed-based exploration prototype about a road across the heath and the buried watch beneath it. The game uses a bundled mono font and a single white-on-black character grid for its title, world, cave, map, and status text.
+**FPARL** (First-Person ASCII Roguelike) is a silent, seed-based exploration prototype about a road across the heath and the buried watch beneath it. The game uses one bundled mono font and a monochrome Unicode grid. Its heath and underwatch now render as a first-person raycast view; the survey map remains available in-game.
 
 ## Download for Windows
 
-[**Download the Windows candidate installer**](https://github.com/441loehex/FPARL/releases/download/v0.1.1-candidate/FPARL-Setup.exe) · [Browse releases and checksums](https://github.com/441loehex/FPARL/releases)
+[**Download the Windows 64-bit installer — FPARL 0.1.2 candidate**](https://github.com/441loehex/FPARL/releases/download/v0.1.2-candidate/FPARL-Setup.exe) · [Browse releases and checksums](https://github.com/441loehex/FPARL/releases)
 
-The candidate installer creates Start Menu shortcuts and offers an optional desktop shortcut. Windows Settings → Apps → Installed apps → FPARL (or the Start Menu uninstaller) removes the installed game and shortcuts. During uninstall, choose whether to also remove local saved runs. Candidate 0.1.1 passed the GitHub Actions install, headless launch, and uninstall smoke steps. It remains an early 2D prototype and has not passed the brief's visual or full-game acceptance checks.
+The installer uses the same Windows application ID and install folder as 0.1.1, so running 0.1.2 over the existing install updates it in place. To remove it cleanly, close the game, open **Windows Settings → Apps → Installed apps → FPARL → Uninstall** (or run **Uninstall FPARL** from the Start Menu), and choose **No** when asked about saved runs to keep them. Choose **Yes** to remove the local save data too. The new candidate is built and its install, launch, and uninstall checks run by GitHub Actions.
+
+## In-game screenshots
+
+These are real 1280 × 720 captures from the running game (seed 3805201158), not mockups.
+
+![First-person heath view](docs/screenshots/heath.png)
+
+*First-person heath view, looking east along the road toward the pine line.*
+
+![Survey map](docs/screenshots/FPARL-3805201158-survey.png)
+
+*The same run's survey map, available with M during play.*
 
 ## Play from source
 
-Install Godot 4.7.2 and open this folder, or run `godot --path .`. Press **N** to begin. Use **WASD** to move, **E** to inspect or use the stair, **Space** to strike, **M** to survey the map, and **Esc** to pause. The prototype is silent.
+Install Godot 4.7.2 and open this folder, or run `godot --path .`. Press **N** to begin. Mouse movement looks around; **W/S** move forward and back, **A/D** strafe, **E** inspects or uses the stair, **Space** strikes, **M** opens the survey map, and **Esc** pauses and releases the cursor. Press **F12** to save a PNG screenshot. The prototype is silent.
 
 ## What this build contains
 
@@ -21,4 +33,4 @@ Install Godot 4.7.2 and open this folder, or run `godot --path .`. Press **N** t
 
 ## Current scope
 
-This remains a small 2D character-map prototype. It is not a first-person 3D RPG and does not yet include a free-look camera, broad biomes or settlements, a complete Unicode atlas pipeline, material matching renderer, or interactive Windows visual review. The visual pass improves the current game without presenting those missing systems as complete. See [the visual notes](docs/VISUAL_BIBLE.md) and [verified status](docs/STATUS.md).
+This remains an early prototype. Its first-person renderer raycasts the existing seeded tile world and draws Unicode characters; it is not the brief's complete geometric 3D scene, semantic glyph matching pipeline, or expanded adventure. Broad biomes and settlements, many game systems, and full visual acceptance remain incomplete. See [the visual notes](docs/VISUAL_BIBLE.md) and [verified status](docs/STATUS.md).

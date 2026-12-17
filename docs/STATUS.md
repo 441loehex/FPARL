@@ -6,13 +6,16 @@
 - Project: Godot 4.7.2, Compatibility renderer, original prototype is a 2D seeded map with movement, inspect/map/pause, save/resume, a cave, rudimentary crawler combat, health, stairs, and a run-ended state.
 - The previous rendering used `ThemeDB.fallback_font`, mixed sizes, and mostly ASCII placeholder marks. Its first-person 3D promise, free camera, full Unicode pipeline, broad content, and installer did not exist.
 
-## Implemented in this visual pass
+## Implemented so far
 
 - Replaced fallback font drawing with a bundled DejaVu Sans Mono font at one 16 px size; included the license.
 - Redesigned the title, field header, heath map, survey key, underground passage, pause overlay, and run-ended screen using a fixed white-on-black character grid.
 - Added distinct deterministic glyph families for road, pine, masonry, ridge, stair, open heath, and cave structure. Retained existing input/gameplay routes. Font antialiasing is disabled for crisp monochrome raster output.
 - Added a font cmap/advance/raster-mask census and a contact sheet. See `assets/glyph-coverage.json` and `assets/glyph-contact-sheet.png`.
 - Added a 64-bit Windows export preset, Inno Setup install/uninstall script, direct installer download CTA in README and the Pages source, and GitHub Actions for Windows export, setup executable, SHA256, tagged release assets, and Pages deployment from `main`.
+- Added a raycast first-person view over the existing seeded grid; mouse look changes yaw and pitch, WASD movement is camera-relative, the map and pause release the cursor, and F12 captures PNGs. The ray depth/horizon fallback was adjusted after a visible session showed an unwanted patterned strip.
+- Captured the actual 1280 × 720 heath view and same-run survey map at seed 3805201158 in `docs/screenshots/`. Mouse motion visibly turned the view from 000° to 196°.
+- Bumped the Windows app/installer version to 0.1.2 and updated the README and Pages source for the new candidate. The same Inno Setup AppId and install directory support in-place upgrades; the uninstaller retains its explicit prompt for save deletion.
 
 ## Verified here
 
@@ -27,6 +30,6 @@
 
 ## Not verified / not complete
 
-- No actual in-game screenshot, visual A/B, 720p/1080p review, target-hardware performance, or interactive Windows desktop session has been observed. The headless dummy renderer crashed on movie capture; the visible X server is not accessible to shell-launched Godot. Windows CI did verify installer install, headless launch, and uninstall.
+- Headless Godot import and launch completed, with sandbox home/cache warnings in this run. No 1080p review, visual A/B, target-hardware performance, Windows desktop visual session, installer upgrade-over-0.1.1 test, or full brief acceptance matrix is complete.
 - The Windows installer workflow passed its smoke steps on a GitHub-hosted Windows runner; it has not been run on a user's target machine. GitHub Actions could not enable Pages: repository settings returned HTTP 403 (`Resource not accessible by integration`). Until Pages is enabled at **Settings → Pages → Build and deployment → GitHub Actions**, `docs/index.html` is not live. The README on the repository page has the working candidate installer link. This is a prerelease, not a finished game release.
-- The brief's full first-person 3D adventure, free-look camera, broad regions/content, fully data-driven structure/semantic renderer, complete Unicode atlas, complete UI/gameplay systems, deterministic visual gallery, QA suite, and release are not complete. This checkout is explicitly an early 2D prototype; this pass does not mislabel it as a finished game.
+- The brief's geometric 3D scene, semantic/structure-matching renderer, material registry, broad regions/content, full UI/gameplay systems, deterministic visual gallery, QA suite, and complete acceptance matrix are not complete. This is a raycast view of a small existing tile map and remains a prototype.

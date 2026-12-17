@@ -59,6 +59,8 @@ jobs:
           $installDir = Join-Path $env:ProgramFiles 'FPARL'
           $game = Join-Path $installDir 'FPARL.exe'
           if (-not (Test-Path $game)) { throw 'Installer did not place FPARL.exe in Program Files.' }
+          $fileVersion = (Get-Item $game).VersionInfo.FileVersion
+          if ($fileVersion -ne '0.1.2.0') { throw "Expected FPARL 0.1.2.0, found $fileVersion." }
           & $game --headless --quit-after 3
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           $uninstaller = Join-Path $installDir 'unins000.exe'

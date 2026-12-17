@@ -2,15 +2,15 @@
 
 ## Scope and intent
 
-The working checkout is an early 2D character-map game. This pass gives that existing game a coherent monochrome field-journal look while preserving its map movement, seed, cave transition, combat, and save behavior. It does not claim to implement the brief's first-person 3D renderer, camera, world systems, or full production game.
+This build is a first-person Unicode raycaster over the existing seeded tile world. It adds mouse-driven look while retaining grid movement, the heath, the small underwatch, the survey map, combat, and local saves. The brief calls for a substantially larger 3D adventure and a structure and semantic matching renderer; neither is implemented by this prototype. The captures below document the actual current build, including the intentional switch to the map view.
 
 ## Rendering rules in this build
 
 - One bundled DejaVu Sans Mono font (`assets/fonts/DejaVuSansMono.ttf`), one fixed 16 px size, one 1280 × 720 viewport, white foreground, black clear color, and font antialiasing disabled.
-- Title, heath, cave, map, pause, and run-ended screens are drawn as text and actual font glyphs on the same mono baseline. There are no colored sprites, sound, font fallback requests, or per-object font sizes.
+- Title, raycast scene, cave, map, pause, and run-ended screens are drawn as text and actual font glyphs on the same mono baseline. There are no colored sprites, sound, font fallback requests, or per-object font sizes.
 - Terrain motifs encode material and purpose: heath uses sparse dots and strokes; the road uses continuous horizontal rules; pine crowns use branching silhouettes; the ruin uses broken masonry; ridge cells use angular peaks; the stair uses a distinct square mark. Seed and world coordinates anchor the small variations.
-- The title uses a spare ruin-and-ridge vignette, generous black space, and field-note headings. The map uses a symbol key. The cave uses denser fractured stone edges, roof strata, columns, and separated crawler/stair glyphs.
-- Interface text is English and uses the same fixed-size font. The world remains the original top-down character map.
+- The title uses a spare ruin-and-ridge vignette, generous black space, and field-note headings. The first-person view raycasts the existing map and renders pines, ruins, ridges, heath, road ruts, and an underwatch with deterministic Unicode textures. The map remains a top-down survey with a symbol key. The cave uses fractured stone boundaries and columns.
+- Mouse movement rotates the view; W/S move along the nearest cardinal direction and A/D strafe. Esc pauses and releases the cursor, M opens the survey, and F12 saves a PNG. Interface text is English and uses the same fixed-size font.
 
 ## Font and measured glyph evidence
 
@@ -20,9 +20,15 @@ At a 16 px render into a 14 × 20 binary probe cell, the audit found 3,322 cmap 
 
 The contact sheet is generated from measured glyph masks. Codepoints that the font cannot represent, full-width forms, control/format/private-use codepoints, combining-only marks, and empty masks are excluded; their counts and filter labels are in the JSON report. Do not treat missing-glyph boxes from other system fonts as part of the accepted set.
 
-## Visual review notes
+## Captures and visual review
 
-The title, map, world, cave, and run-ended states have not yet received a pixel screenshot comparison at 720p and 1080p. A headless game boot is verified, but this machine's headless dummy renderer crashes when asked to capture a movie, and its shell process cannot connect to the visible X server. No visual acceptance or benchmark is claimed. The glyph sheet is font-audit evidence, not a game screenshot.
+These are real 1280 × 720 game captures from the running Godot 4.7.2 Compatibility build, seed 3805201158. The first-person frame was captured facing 000° in the heath with health 5/5; the map is the same run in survey mode. The game was launched in the visible Linux desktop. Mouse movement was observed changing the HUD heading from 000° to 196° while the scene turned.
+
+![First-person heath capture](screenshots/heath.png)
+
+![Survey map capture](screenshots/FPARL-3805201158-survey.png)
+
+The earlier horizon fallback drew a dense patterned strip when a ray reached its depth limit. That fallback now leaves non-solid far cells blank and the world depth is extended so distant blocking terrain can form the horizon. This is a practical visual correction, not the brief's proposed material-aware pen-and-ink renderer. No 1080p, performance, Windows desktop visual check, full state gallery, or visual acceptance matrix is claimed.
 
 ## Research references supplied with the brief
 

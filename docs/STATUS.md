@@ -2,7 +2,7 @@
 
 ## Repository and baseline
 
-- The workspace contains a fresh, uncommitted `work` branch with no commits; `origin` is `https://github.com/441loehex/FPARL.git` and advertises no refs. No remote release or installer is available.
+- The workspace started as a fresh, uncommitted `work` branch; the first project commit is now on `main` at `e10b593`. `origin` is `https://github.com/441loehex/FPARL.git`.
 - Project: Godot 4.7.2, Compatibility renderer, original prototype is a 2D seeded map with movement, inspect/map/pause, save/resume, a cave, rudimentary crawler combat, health, stairs, and a run-ended state.
 - The previous rendering used `ThemeDB.fallback_font`, mixed sizes, and mostly ASCII placeholder marks. Its first-person 3D promise, free camera, full Unicode pipeline, broad content, and installer did not exist.
 
@@ -20,11 +20,12 @@
 - `HOME=/tmp/fparl-home godot --headless --path . --quit-after 3` — exited 0.
 - Gameplay smoke harness — new run and movement, enter the underwatch, strike the crawler, return to the heath, take the fatal hit, and replay after death all passed.
 - `python3 tools/glyph_audit.py` — exited 0; 3,322 cmap entries, 3,178 filtered codepoints, 2,802 distinct 16 px probe masks, no missing game glyph literals in the bundled font.
+- GitHub Actions run `50174484657` exported the Windows x64 game, built the Inno Setup installer, installed it, launched it headlessly, uninstalled it, verified the install directory disappeared, and uploaded the installer and SHA256 file. This run's separate Pages job failed during first-time site creation.
 - `godot --headless --path . --export-release 'Windows Desktop' ...` recognized the preset but could not export because no Windows export templates are installed in this Linux workspace. The workflow downloads them on a Windows runner.
 - `git diff --check` — see final review below.
 
 ## Not verified / not complete
 
 - No actual in-game screenshot, visual A/B, 720p/1080p review, target-hardware performance, or Windows install/uninstall run has been observed. The headless dummy renderer crashed on movie capture; the visible X server is not accessible to shell-launched Godot.
-- The Windows x64 export and Inno Setup compilation have not run here. The GitHub Actions workflow includes a Windows install, launch, and uninstall smoke step, but it has not run yet. `docs/index.html` is a Pages source and GitHub Actions deployment is configured; the initial commit has not been pushed yet, so there is no live page. No version tag exists, so the prominently linked release asset does not exist yet.
+- The Windows installer workflow has passed its smoke steps on a GitHub-hosted Windows runner; it has not been run on a user's target machine. GitHub Actions could not enable Pages: repository settings returned HTTP 403 (`Resource not accessible by integration`). Until Pages is enabled at **Settings → Pages → Build and deployment → GitHub Actions**, `docs/index.html` is not live. The README on the repository page already has the download button. A prerelease tag will attach the installer; it is not published yet.
 - The brief's full first-person 3D adventure, free-look camera, broad regions/content, fully data-driven structure/semantic renderer, complete Unicode atlas, complete UI/gameplay systems, deterministic visual gallery, QA suite, and release are not complete. This checkout is explicitly an early 2D prototype; this pass does not mislabel it as a finished game.

@@ -4,9 +4,9 @@
 
 ## Download for Windows
 
-[**Download the Windows installer**](https://github.com/441loehex/FPARL/releases/latest/download/FPARL-Setup.exe) · [Browse releases and checksums](https://github.com/441loehex/FPARL/releases)
+[**Download the Windows candidate installer**](https://github.com/441loehex/FPARL/releases/download/v0.1.0-candidate/FPARL-Setup.exe) · [Browse releases and checksums](https://github.com/441loehex/FPARL/releases)
 
-The installer creates Start Menu shortcuts and offers an optional desktop shortcut. Windows Settings → Apps → Installed apps → FPARL (or the Start Menu uninstaller) removes the installed game and shortcuts. During uninstall, choose whether to also remove local saved runs. No installer is published yet; the download becomes available after a tagged `v*` release is built by GitHub Actions.
+The candidate installer creates Start Menu shortcuts and offers an optional desktop shortcut. Windows Settings → Apps → Installed apps → FPARL (or the Start Menu uninstaller) removes the installed game and shortcuts. During uninstall, choose whether to also remove local saved runs. The candidate passed the GitHub Actions install, headless launch, and uninstall smoke steps. It remains an early 2D prototype and has not passed the brief's visual or full-game acceptance checks.
 
 ## Play from source
 
